@@ -51,7 +51,6 @@ Exemplo:
 
 ## Documentação
 
-- [[Visão Geral]]
 - [[Arquitetura do Sistema]]
 - [[Banco de Dados]]
 - [[Funcionalidades]]
