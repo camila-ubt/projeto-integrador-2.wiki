@@ -1,66 +1,19 @@
 # Paola Galvão Studio
 
-Sistema web desenvolvido como parte do Projeto Integrador II da UNIVESP.
+Sistema web desenvolvido no Projeto Integrador II da UNIVESP para apoiar a organização e a gestão do Paola Galvão Studio.
 
-> **Status do projeto: Em desenvolvimento — versão Beta**
->
-> O sistema possui uma primeira versão funcional disponível para testes. Algumas funcionalidades ainda poderão sofrer alterações, correções e melhorias durante a validação com a cliente.
+**Em desenvolvimento — primeira versão Beta funcional.** Esta etapa é dedicada aos testes e à validação com a cliente, com ajustes antes da entrega final.
 
-## Sobre o projeto
-
-O sistema foi desenvolvido para auxiliar na organização e gestão do Paola Galvão Studio, centralizando informações que anteriormente eram controladas por diferentes meios, como agenda, WhatsApp e planilhas.
-
-## Tecnologias
-
-- Next.js
-- React
-- JavaScript
-- Node.js
-- PostgreSQL / Neon
-- NextAuth
-- Vercel
-- GitHub Actions
-
-## Funcionalidades atuais
-
-- Página pública do estúdio
-- Visualização de serviços
-- Agendamento online
-- Bloqueio de horários ocupados
-- Tratamento de serviços que exigem avaliação prévia
-- Integração com WhatsApp
-- Área administrativa protegida
-- Dashboard
-- Gestão de agendamentos
-- Gestão de clientes
-- Histórico de atendimentos
-- Gestão de retornos
-- Cadastro e gerenciamento de serviços
-- Caixa / financeiro
-- Layout responsivo
-
-## Versão
-
-O projeto utiliza versões Beta enquanto permanece em desenvolvimento.
-
-As versões são identificadas no rodapé do sistema e possuem Releases correspondentes no GitHub.
-
-Exemplo:
-
-`v0.1.0-beta.bd834f3`
+A área pública apresenta o estúdio, os serviços e o agendamento online, com integração com o WhatsApp para avaliações prévias. O painel administrativo reúne agenda, clientes, histórico, retornos, serviços e caixa.
 
 ## Documentação
 
-- [[Arquitetura do Sistema]]
-- [[Banco de Dados]]
-- [[Funcionalidades]]
-- [[API]]
-- [[Agendamento]]
-- [[Área Administrativa]]
-- [[Desenvolvimento e Git]]
-- [[Versionamento e Releases]]
-- [[Roadmap]]
+- [Arquitetura do Sistema](Arquitetura-do-Sistema): organização da aplicação e tecnologias.
+- [Banco de Dados](Banco-de-Dados): tabelas, relacionamentos e regras do schema.
+- [Funcionalidades](Funcionalidades): recursos disponíveis nas telas.
+- [API](API): rotas públicas e protegidas.
+- [Desenvolvimento e Git](Desenvolvimento-e-Git): colaboração, revisão e verificações.
+- [Versionamento e Releases](Versionamento-e-Releases): identificação e publicação das versões Beta.
+- [Roadmap](Roadmap): evolução durante os testes com a cliente.
 
-## Situação atual
-
-A versão Beta será utilizada para testes, validação das funcionalidades e coleta de feedback antes da entrega definitiva do projeto.
+Documentação revisada com base na `main`, commit [`bd834f3`](https://github.com/camila-ubt/projeto-integrador-2/commit/bd834f35d877791d4afa83ff221601294ff24f21).
