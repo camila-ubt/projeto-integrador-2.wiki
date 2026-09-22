@@ -4,7 +4,7 @@ A evolução da Beta acompanha os testes da equipe e a validação com a cliente
 
 ## Base funcional
 
-A primeira versão reúne a área pública, agendamento online, contato pelo WhatsApp para avaliação prévia e painel administrativo. O banco já mantém os relacionamentos, bloqueia conflitos entre horários agendados e gera recomendações de retorno. Os recursos de cada tela estão em [[Funcionalidades](app://-/Funcionalidades)](Funcionalidades).
+A primeira versão reúne a área pública, agendamento online, contato pelo WhatsApp para avaliação prévia e painel administrativo. O banco já mantém os relacionamentos, bloqueia conflitos entre horários agendados e gera recomendações de retorno. Os recursos de cada tela estão em [Funcionalidades](Funcionalidades).
 
 ## Testes internos da Beta
 
