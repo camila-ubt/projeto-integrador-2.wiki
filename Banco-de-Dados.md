@@ -4,7 +4,7 @@ O PostgreSQL/Neon concentra os dados do estúdio. A estrutura documentada corres
 
 ## Tabelas
 
-As tabelas principais do sistema utilizam UUID como identificador. A tabela técnica `rate_limits` usa uma chave textual gerada a partir de hash para controlar tentativas de acesso. Os principais campos são:
+As tabelas principais do sistema utilizam UUID como identificador. Os principais campos são:
 
 | Tabela | Dados armazenados |
 | --- | --- |
